@@ -1,30 +1,16 @@
-### Hello, I'm Imran 👋
-[Imran's personal site](https://imran-ios.github.io/portfolio/)
+### Hi, I'm Imran Ali 👋
 
-<!--
-**imran-ios/imran-ios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior iOS Engineer based in Bengaluru, India, with nearly 8 years of
+experience building and shipping enterprise iOS applications from scratch
+to the App Store.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning Data Structures and Algorithm
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
-I'm a self-taught passionate iOS developer from India 🇮🇳
-
-About me
-
-- Senior iOS Engineer at Keabis Tech Pvt Ltd
-- I’m currently learning Data Structures and Algorithm
-- I’m looking for help with Senior ios developer in combine framework
-
-[![Imran's GitHub stats](https://github-readme-stats.vercel.app/api?username=imran-ios)](https://github.com/imran-ios/github-readme-stats)
+- 🏢 Currently: Senior iOS Engineer at Klarioq Solutions, building an
+  event management application from scratch
+- 📱 Shipped: HRMS with geo-fenced attendance, QbitTMS logistics platform,
+  Keabis DBSP facilities management with QR-code checklists
+- 🛠 Stack: Swift, SwiftUI, UIKit, MVVM, REST APIs, Alamofire, Core Data,
+  MapKit, CoreLocation, Charts, Firebase
+- 🔭 Focus: Modern SwiftUI architecture, Swift Concurrency, and
+  automation testing with XCTest/XCUITest
+- 📫 LinkedIn: https://www.linkedin.com/in/imran-ios/
 
